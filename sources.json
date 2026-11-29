@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-10-24",
+  "date": "2026-11-29",
   "skills": [
     {
       "name": "learn-anything-fast",
@@ -34,13 +34,28 @@
       "selection_note": "Preserved the later reviewed Codex/Claude reference revision, including superscript/subscript fractions, binomial notation and operator style; stale CC Switch reference was not retained."
     },
     {
-      "name": "skillspector",
+      "name": "doc",
       "repo": "zjc20030326/personal-agent-skills",
       "branch": "main",
       "commit": null,
-      "path": "skills/skillspector",
-      "kind": "personal",
-      "upstream_origin": null
+      "path": "skills/doc",
+      "kind": "archived-upstream",
+      "upstream_origin": {
+        "repository": "openai/skills",
+        "path": "skills/.curated/doc",
+        "commit": "45d05d75363abf13f99d09e899d61e07b8010685",
+        "reason": "Package removed from upstream main; last available upstream snapshot retained."
+      }
+    },
+    {
+      "name": "ai4math-paper-reading",
+      "directory": "AI4Math-Paper-Reading",
+      "repo": "VeryMath/AI4Math-Paper-Reading",
+      "branch": "main",
+      "commit": null,
+      "path": "",
+      "kind": "upstream",
+      "installed_content_hash": "f77c1c422fefc2d0877ee104bd5a5babbc3acc24cc80295519a815b1cddfa68d"
     },
     {
       "name": "academic-paper-review",
@@ -51,28 +66,164 @@
       "kind": "upstream"
     },
     {
-      "name": "agent-browser",
-      "repo": "vercel-labs/agent-browser",
+      "name": "anti-defensive-writing",
+      "repo": "Adkid-Zephyr/anti-defensive-writing-Skill",
       "branch": "main",
-      "commit": "372ac5ce20fab885dbf45ee0c9d510ec8c3b6fdb",
-      "path": "skills/agent-browser",
+      "commit": null,
+      "path": "skills/anti-defensive-writing",
+      "kind": "upstream",
+      "installed_content_hash": "8140e9fed6899f0036060c3696664b04f7a3d13d30b31b6b331102a3b88b05d9"
+    },
+    {
+      "name": "handoff",
+      "repo": "mattpocock/skills",
+      "branch": "main",
+      "commit": "5beb35b040e3de97e54fa9e386d7e42d15c295c2",
+      "path": "skills/productivity/handoff",
       "kind": "upstream"
     },
     {
-      "name": "arxiv",
-      "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "name": "hindsight-coding-agent",
+      "repo": null,
+      "branch": null,
+      "commit": null,
+      "path": null,
+      "kind": "local-machine",
+      "installed_content_hash": "b1f672a5dd3d5419f5d4ead27dd27474ac5f5ea2d58bd32c3f5b13dd77d6077f",
+      "version_note": "Machine-local skill generated for the local Hindsight coding-agent memory setup; not vendored in this repository."
+    },
+    {
+      "name": "managing-python-dependencies",
+      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
       "branch": "main",
-      "commit": "23745b69a14880b5716d1773e5d20f5f1e6ab1d6",
-      "path": "skills/arxiv",
+      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
+      "path": "skills/managing-python-dependencies",
       "kind": "upstream"
     },
     {
-      "name": "find-skills",
-      "repo": "vercel-labs/skills",
+      "name": "math-reasoning",
+      "repo": "lingzhi227/agent-research-skills",
       "branch": "main",
-      "commit": "a80e4c9d12d607631249d4d7d059f835d4b2f13a",
-      "path": "skills/find-skills",
+      "commit": "9e6c085d65e313e475e921fdfe795ac11eb7589e",
+      "path": "skills/math-reasoning",
       "kind": "upstream"
+    },
+    {
+      "name": "ml-best-practices",
+      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
+      "branch": "main",
+      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
+      "path": "skills/ml-best-practices",
+      "kind": "upstream"
+    },
+    {
+      "name": "nature-downloader",
+      "repo": "Yuan1z0825/nature-skills",
+      "branch": "main",
+      "commit": null,
+      "path": "skills/nature-downloader",
+      "kind": "upstream",
+      "installed_content_hash": "c2ad17f59094432e4ae3dd578af74a53f9088a1e631f6cd84429a455b261ef2e"
+    },
+    {
+      "name": "nature-figure",
+      "repo": "Yuan1z0825/nature-skills",
+      "branch": "main",
+      "commit": null,
+      "path": "skills/nature-figure",
+      "kind": "upstream",
+      "installed_content_hash": "87b102a571f3a5ffa831a3605a6c24c1160355b240b733aaf2dda235acfd9d0e"
+    },
+    {
+      "name": "nature-image2ppt",
+      "repo": "Yuan1z0825/nature-skills",
+      "branch": "main",
+      "commit": null,
+      "path": "skills/nature-image2ppt",
+      "kind": "upstream",
+      "installed_content_hash": "b65eceabf196eb5a9b748637455e4a190d5c28b69aed54a0f5f7d662781c01f1"
+    },
+    {
+      "name": "nature-paper-trans",
+      "repo": "Yuan1z0825/nature-skills",
+      "branch": "main",
+      "commit": null,
+      "path": "skills/nature-paper-trans",
+      "kind": "upstream",
+      "installed_content_hash": "327ca70593fddc3bf6b696abb49b9a88087015043c80c2e9391d8e3d751d1804"
+    },
+    {
+      "name": "nature-paper2word",
+      "repo": "Yuan1z0825/nature-skills",
+      "branch": "main",
+      "commit": null,
+      "path": "skills/nature-paper2word",
+      "kind": "upstream",
+      "installed_content_hash": "3a06068cab088e2e3243cc2ed7b2d1a8a443b50cc4515920de1342b43bc779ca"
+    },
+    {
+      "name": "nature-polishing",
+      "repo": "Yuan1z0825/nature-skills",
+      "branch": "main",
+      "commit": null,
+      "path": "skills/nature-polishing",
+      "kind": "upstream",
+      "installed_content_hash": "9a5edfb9917b0d265f48dffbec35676079e161f7921842d5c620f4921cfaf1c7"
+    },
+    {
+      "name": "researchwrite",
+      "directory": "nature-proposal-writer",
+      "repo": "Yuan1z0825/nature-skills",
+      "branch": "main",
+      "commit": null,
+      "path": "skills/nature-proposal-writer",
+      "kind": "upstream",
+      "installed_content_hash": "7d3a5da1373b88c49f9cec6e78dba511b5ea47ce1377f2147e88a4ea9dfdf4d1"
+    },
+    {
+      "name": "nature-reader",
+      "repo": "Yuan1z0825/nature-skills",
+      "branch": "main",
+      "commit": null,
+      "path": "skills/nature-reader",
+      "kind": "upstream",
+      "installed_content_hash": "8408e37994c2c15b8690d25f8bcf7b4f5b08a4f7f2ce34a9410c56aa985eaa87"
+    },
+    {
+      "name": "nature-ref-verifier",
+      "repo": "Yuan1z0825/nature-skills",
+      "branch": "main",
+      "commit": null,
+      "path": "skills/nature-ref-verifier",
+      "kind": "upstream",
+      "installed_content_hash": "379f9d28755d43ee8303cfedd011f470819b94342bebd67319252e41d0875dc6"
+    },
+    {
+      "name": "nature-shared",
+      "repo": "Yuan1z0825/nature-skills",
+      "branch": "main",
+      "commit": null,
+      "path": "skills/nature-shared",
+      "kind": "upstream",
+      "installed_content_hash": "705ae8cfe19751d480e31bdf3a1265483524c1d8b3733c99feec995f3cc64e40"
+    },
+    {
+      "name": "nature-statistics",
+      "repo": "Yuan1z0825/nature-skills",
+      "branch": "main",
+      "commit": null,
+      "path": "skills/nature-statistics",
+      "kind": "upstream",
+      "installed_content_hash": "5822b72997029a38dcd5a994bbea325199105d5b798d4eb7f707c8cb27e029d5"
+    },
+    {
+      "name": "nature-writing",
+      "repo": "Yuan1z0825/nature-skills",
+      "branch": "main",
+      "commit": null,
+      "path": "skills/nature-writing",
+      "kind": "upstream",
+      "installed_content_hash": "bc168fe044ed683a6fb6244380caf284ba7282d12ee8a3b21a9fea389f6b962a"
     },
     {
       "name": "obsidian-markdown",
@@ -81,6 +232,16 @@
       "commit": "3ccff5338ea700537839b21900aa5358a0402c98",
       "path": "skills/obsidian-markdown",
       "kind": "upstream"
+    },
+    {
+      "name": "paper-reading",
+      "directory": "paper-reading-skill",
+      "repo": "ddhh-gif/paper-reading-skill",
+      "branch": "main",
+      "commit": null,
+      "path": "",
+      "kind": "upstream",
+      "installed_content_hash": "81d23a83eee4fc46377e7e69040695d289f23646522693e9020d8448bdbf19eb"
     },
     {
       "name": "paper-search",
@@ -115,315 +276,14 @@
       "kind": "upstream"
     },
     {
-      "name": "literature-search-arxiv",
-      "repo": "google-deepmind/science-skills",
-      "branch": "main",
-      "commit": "4de6786171f1479026da5d3a00f110703c8ba35e",
-      "path": "skills/literature_search_arxiv",
-      "kind": "upstream"
-    },
-    {
-      "name": "math-reasoning",
-      "repo": "lingzhi227/agent-research-skills",
-      "branch": "main",
-      "commit": "9e6c085d65e313e475e921fdfe795ac11eb7589e",
-      "path": "skills/math-reasoning",
-      "kind": "upstream"
-    },
-    {
       "name": "systematic-literature-review",
       "repo": "bytedance/deer-flow",
       "branch": "main",
       "commit": "a041af542f126e96e859497392f8959f24af5c18",
       "path": "skills/public/systematic-literature-review",
       "kind": "upstream"
-    },
-    {
-      "name": "caveman",
-      "repo": "Karnonson/caveman",
-      "branch": "main",
-      "commit": "ed48ec44b7596ff2faa33e70218003a3cc1d8896",
-      "path": "skills/caveman",
-      "kind": "upstream"
-    },
-    {
-      "name": "caveman-commit",
-      "repo": "Karnonson/caveman",
-      "branch": "main",
-      "commit": "ed48ec44b7596ff2faa33e70218003a3cc1d8896",
-      "path": "skills/caveman-commit",
-      "kind": "upstream"
-    },
-    {
-      "name": "caveman-compress",
-      "repo": "Karnonson/caveman",
-      "branch": "main",
-      "commit": "ed48ec44b7596ff2faa33e70218003a3cc1d8896",
-      "path": "skills/caveman-compress",
-      "kind": "upstream"
-    },
-    {
-      "name": "caveman-help",
-      "repo": "Karnonson/caveman",
-      "branch": "main",
-      "commit": "ed48ec44b7596ff2faa33e70218003a3cc1d8896",
-      "path": "skills/caveman-help",
-      "kind": "upstream"
-    },
-    {
-      "name": "caveman-review",
-      "repo": "Karnonson/caveman",
-      "branch": "main",
-      "commit": "ed48ec44b7596ff2faa33e70218003a3cc1d8896",
-      "path": "skills/caveman-review",
-      "kind": "upstream"
-    },
-    {
-      "name": "grill-me",
-      "repo": "mattpocock/skills",
-      "branch": "main",
-      "commit": "5beb35b040e3de97e54fa9e386d7e42d15c295c2",
-      "path": "skills/productivity/grill-me",
-      "kind": "upstream"
-    },
-    {
-      "name": "grilling",
-      "repo": "mattpocock/skills",
-      "branch": "main",
-      "commit": "5beb35b040e3de97e54fa9e386d7e42d15c295c2",
-      "path": "skills/productivity/grilling",
-      "kind": "upstream"
-    },
-    {
-      "name": "handoff",
-      "repo": "mattpocock/skills",
-      "branch": "main",
-      "commit": "5beb35b040e3de97e54fa9e386d7e42d15c295c2",
-      "path": "skills/productivity/handoff",
-      "kind": "upstream"
-    },
-    {
-      "name": "doc",
-      "repo": "zjc20030326/personal-agent-skills",
-      "branch": "main",
-      "commit": null,
-      "path": "skills/doc",
-      "kind": "archived-upstream",
-      "upstream_origin": {
-        "repository": "openai/skills",
-        "path": "skills/.curated/doc",
-        "commit": "45d05d75363abf13f99d09e899d61e07b8010685",
-        "reason": "Package removed from upstream main; last available upstream snapshot retained."
-      }
-    },
-    {
-      "name": "sora",
-      "repo": "zjc20030326/personal-agent-skills",
-      "branch": "main",
-      "commit": null,
-      "path": "skills/sora",
-      "kind": "archived-upstream",
-      "upstream_origin": {
-        "repository": "openai/skills",
-        "path": "skills/.curated/sora",
-        "commit": "728a3e9ba7240b7dfdda961b67775ec324fd639a",
-        "reason": "Package removed from upstream main; last available upstream snapshot retained."
-      }
-    },
-    {
-      "name": "accidental-data-loss-prevention",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/accidental-data-loss-prevention",
-      "kind": "upstream"
-    },
-    {
-      "name": "bigquery-data-transfer-service",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/bigquery-data-transfer-service",
-      "kind": "upstream"
-    },
-    {
-      "name": "building-data-apps",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/building-data-apps",
-      "kind": "upstream"
-    },
-    {
-      "name": "data-autocleaning",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/data-autocleaning",
-      "kind": "upstream"
-    },
-    {
-      "name": "dataform-bigquery",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/dataform-bigquery",
-      "kind": "upstream"
-    },
-    {
-      "name": "dbt-bigquery",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/dbt-bigquery",
-      "kind": "upstream"
-    },
-    {
-      "name": "developing-with-bigquery",
-      "repo": "zjc20030326/personal-agent-skills",
-      "branch": "main",
-      "commit": null,
-      "path": "skills/developing-with-bigquery",
-      "kind": "legacy-google-snapshot",
-      "upstream_origin": {
-        "publisher": "google",
-        "license": "Apache-2.0",
-        "exact_upstream_skill_path": "unconfirmed",
-        "reason": "Preserved installed package; do not bind a similarly named but different upstream skill."
-      }
-    },
-    {
-      "name": "discovering-gcp-data-assets",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/discovering-gcp-data-assets",
-      "kind": "upstream"
-    },
-    {
-      "name": "gcloud-auth-verification",
-      "repo": "zjc20030326/personal-agent-skills",
-      "branch": "main",
-      "commit": null,
-      "path": "skills/gcloud-auth-verification",
-      "kind": "legacy-google-snapshot",
-      "upstream_origin": {
-        "publisher": "google",
-        "license": "Apache-2.0",
-        "exact_upstream_skill_path": "unconfirmed",
-        "reason": "Preserved installed package; do not bind a similarly named but different upstream skill."
-      }
-    },
-    {
-      "name": "gcp-composer-troubleshooting",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/gcp-composer-troubleshooting",
-      "kind": "upstream"
-    },
-    {
-      "name": "gcp-data-pipelines",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/gcp-data-pipelines",
-      "kind": "upstream"
-    },
-    {
-      "name": "gcp-dataflow",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/gcp-dataflow",
-      "kind": "upstream"
-    },
-    {
-      "name": "gcp-pipeline-orchestration",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/gcp-pipeline-orchestration",
-      "kind": "upstream"
-    },
-    {
-      "name": "gcp-pipeline-resource-provisioning",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/gcp-pipeline-resource-provisioning",
-      "kind": "upstream"
-    },
-    {
-      "name": "gcp-spark",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/gcp-spark",
-      "kind": "upstream"
-    },
-    {
-      "name": "managing-python-dependencies",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/managing-python-dependencies",
-      "kind": "upstream"
-    },
-    {
-      "name": "ml-best-practices",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/ml-best-practices",
-      "kind": "upstream"
-    },
-    {
-      "name": "notebook-guidance",
-      "repo": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "branch": "main",
-      "commit": "9a49a83f0e1088e8a64cd6d7db686dab20ccb7a3",
-      "path": "skills/notebook-guidance",
-      "kind": "upstream"
-    },
-    {
-      "name": "skill-repair",
-      "repo": "zjc20030326/personal-agent-skills",
-      "branch": "main",
-      "commit": null,
-      "path": "skills/skill-repair",
-      "kind": "legacy-google-snapshot",
-      "upstream_origin": {
-        "publisher": "google",
-        "license": "Apache-2.0",
-        "exact_upstream_skill_path": "unconfirmed",
-        "reason": "Preserved installed package; do not bind a similarly named but different upstream skill."
-      }
-    },
-    {
-      "name": "ai4math-paper-reading",
-      "directory": "AI4Math-Paper-Reading",
-      "repo": "VeryMath/AI4Math-Paper-Reading",
-      "branch": "main",
-      "commit": null,
-      "path": "",
-      "kind": "upstream",
-      "installed_content_hash": "efaad431cd8aaa2d9d8476316b7115a43ddcf1433442d6856e6810116bf33a65",
-      "version_note": "Installed manually via CC Switch; content hash records installed bytes, not an inferred upstream commit."
-    },
-    {
-      "name": "paper-reading",
-      "directory": "paper-reading-skill",
-      "repo": "ddhh-gif/paper-reading-skill",
-      "branch": "main",
-      "commit": null,
-      "path": "",
-      "kind": "upstream",
-      "installed_content_hash": "81d23a83eee4fc46377e7e69040695d289f23646522693e9020d8448bdbf19eb",
-      "version_note": "Installed manually via CC Switch; content hash records installed bytes, not an inferred upstream commit."
     }
   ],
-  "maintenance_note": "Removed math, cavecrew and caveman-stats on 2026-10-24: incomplete project/agent dependencies and low relevance to the current paper-reading workflow.",
-  "package_count": 47,
-  "discovered_skill_entries": 60
+  "maintenance_note": "Pruned unused GCP/BigQuery, caveman, journal-only nature-* and duplicate skills on 2026-11-29; removed 5 unused snapshots (developing-with-bigquery, gcloud-auth-verification, skill-repair, skillspector, sora) from this repository and aligned the active set to 31 skills tailored for graduation thesis writing, literature reading, math/LaTeX, Python and Office workflows.",
+  "package_count": 31
 }
